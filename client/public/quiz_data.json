@@ -1,0 +1,338 @@
+[
+  {
+    "chapter": "CH1",
+    "question": "With deadlock detection, requested resources are granted to:",
+    "answer": "Threads",
+    "distractors": ["Processes", "Resources", "Memory Blocks"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "If no cycle exists in the resources allocation graph, then:",
+    "answer": "The system will be in a safe state",
+    "distractors": ["Deadlock will occur", "The system is unstable", "Resources are exhausted"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "The resources allocation graph is not applicable to a resources allocation system:",
+    "answer": "With multiple instances of each resources type",
+    "distractors": ["With a single instance of each resource type", "With a single thread", "With a single process"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "The content of the matrix Need is:",
+    "answer": "Max – Allocation",
+    "distractors": ["Max + Allocation", "Available – Max", "Allocation – Max"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "The wait – for graph is a deadlock detection algorithm that is applicable when:",
+    "answer": "All resources have a single instance",
+    "distractors": ["All resources have multiple instances", "The system is in a safe state", "Only one process is running"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "A system has 3 threads sharing 4 resources. If each thread needs a maximum of 2 units then, deadlock:",
+    "answer": "Can never occur",
+    "distractors": ["Will always occur", "May occur", "Occurs only if resources are pre-empted"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "An edge from process Ti to Tj in a wait for graph indicates that:",
+    "answer": "Ti is waiting for Tj to release a resource that Ti needs",
+    "distractors": ["Tj is waiting for Ti to release a resource", "Ti has finished execution", "Tj is a child process of Ti"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "A direct method of deadlock prevention is to prevent the occurrence of a:",
+    "answer": "Circular Wait",
+    "distractors": ["Mutual Exclusion", "No Preemption", "Hold and Wait"]
+  },
+  {
+    "chapter": "CH1",
+    "question": "A deadlock avoidance algorithm dynamically examines the ---- to ensure that a circular-wait condition can never exist:",
+    "answer": "Resource allocation state",
+    "distractors": ["Process execution time", "System memory usage", "CPU utilization"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Memory allocation and deallocation can be managed by:",
+    "answer": "MMU",
+    "distractors": ["CPU", "OS Kernel", "Hard Disk"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Some computer architecture provides a ---- to simplify dynamic relocation:",
+    "answer": "Relocation Register",
+    "distractors": ["Base Register", "Limit Register", "Program Counter"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "External fragmentation occurs when a:",
+    "answer": "Memory area remain unused because it is too small to be allocated",
+    "distractors": ["Process is allocated more memory than requested", "Memory is swapped to disk", "Page fault occurs"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Internal fragmentation results in:",
+    "answer": "More memory is allocated than requested by the process",
+    "distractors": ["Unused memory between allocated blocks", "Memory being swapped out", "System crash"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Contiguous memory allocation is the classical memory allocation model in which:",
+    "answer": "Each process is allocated a single contiguous area in the memory",
+    "distractors": ["Memory is divided into fixed-size pages", "Memory is divided into variable-size segments", "Processes share the same memory space"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Contiguous memory allocation faces the problem of:",
+    "answer": "Memory fragmentation",
+    "distractors": ["Thrashing", "Deadlock", "Starvation"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Logical Address is the address:",
+    "answer": "Of an instruction or data bytes as used in a process",
+    "distractors": ["In the physical memory", "In the secondary storage", "In the cache memory"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "The CPU sends the ------ of each data or instruction used in the process to the MMU.",
+    "answer": "Logical address",
+    "distractors": ["Physical address", "Base address", "Offset address"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "The MMU uses the memory allocation information stored in the table to compute corresponding:",
+    "answer": "Physical address",
+    "distractors": ["Logical address", "Virtual address", "Segment address"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Memory management technique in which system stores and retrieves data from secondary storage for use in main memory is called?",
+    "answer": "Paging",
+    "distractors": ["Segmentation", "Swapping", "Compaction"]
+  },
+  {
+    "chapter": "CH2",
+    "question": "Page table length register (PTLR) indicates the size of:",
+    "answer": "Page table",
+    "distractors": ["Page size", "Frame size", "Physical memory"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "Paging is implemented in:",
+    "answer": "Hardware",
+    "distractors": ["Software", "Firmware", "Operating System"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "The memory allocation policy which allocate the largest hole to the process is:",
+    "answer": "Worst fit",
+    "distractors": ["Best fit", "First fit", "Next fit"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "In FIFO page replacement algorithm, when a page must be replaced, the chosen one is:",
+    "answer": "The oldest one",
+    "distractors": ["The newest one", "The least recently used", "The most frequently used"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "Working set model for page replacement is based on the assumption of:",
+    "answer": "Locality",
+    "distractors": ["Fragmentation", "Thrashing", "Deadlock"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "When a process selects a replacement frame from the set of all frames the replacement is:",
+    "answer": "Global replacement",
+    "distractors": ["Local replacement", "Optimal replacement", "FIFO replacement"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "When process is busy swapping pages in and out is called:",
+    "answer": "Thrashing",
+    "distractors": ["Paging", "Segmentation", "Swapping"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "The algorithm that replace a page that has not been used for the longest period of time is:",
+    "answer": "LRU",
+    "distractors": ["FIFO", "Optimal", "Clock"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "Loading the pages before letting processes run is known as:",
+    "answer": "Pre-paging",
+    "distractors": ["Demand Paging", "Swapping", "Segmentation"]
+  },
+  {
+    "chapter": "CH3",
+    "question": "A reference bit (R) is used in which of the following algorithms:",
+    "answer": "Clock",
+    "distractors": ["FIFO", "LRU", "Optimal"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "The _____ present a uniform device-access interface to the I/O subsystem, much as system calls provide a standard interface between the application and the operating system.",
+    "answer": "Device drivers",
+    "distractors": ["Device", "Buses", "I/O system"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "A ____ is a collection of electronics that can operate a port, a bus, or a device.",
+    "answer": "Controller",
+    "distractors": ["Driver", "Adapter", "Bus"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "The hardware mechanism that allows a device to notify the CPU is called:",
+    "answer": "Interrupt",
+    "distractors": ["Polling", "Signal", "Trap"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "For large data transfers,_____ is used.",
+    "answer": "DMA",
+    "distractors": ["CPU", "MMU", "Cache"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "A character stream device transfer:",
+    "answer": "Byte one by one",
+    "distractors": ["Block by block", "Page by page", "Frame by frame"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "Device drivers are implemented to interface:",
+    "answer": "All of the mentioned (Character device – Block devices – network devices)",
+    "distractors": ["Character device only", "Block devices only", "Network devices only"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "The time taken for the desired sector to rotate to the disk head is called:",
+    "answer": "Rotational latency",
+    "distractors": ["Seek time", "Transfer time", "Access time"]
+  },
+  {
+    "chapter": "CH4",
+    "question": "SSTF algorithm, like SJF____ of some requests.",
+    "answer": "May cause starvation",
+    "distractors": ["Prevents starvation", "Optimizes throughput", "Minimizes latency"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "In file allocation system, the following allocation scheme(s) can be used without causing external fragmentation:",
+    "answer": "Linked and indexed",
+    "distractors": ["Contiguous only", "Linked only", "Indexed only"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "A ______ contains information about the file, including ownership, permissions, and location of the file contents:",
+    "answer": "File Control Block (FCB)",
+    "distractors": ["Inodes", "Directory Entry", "Super block"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "The state of the file system is contained in:",
+    "answer": "Super block",
+    "distractors": ["File Control Block", "Directory Entry", "Inodes"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "The directory can be viewed as a ____ that translates file names into their directory entires.",
+    "answer": "Symbol table",
+    "distractors": ["Hash table", "Index table", "Lookup table"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "In a two-level directory structure,when a user refers to a particular file:",
+    "answer": "Both MFD and UFD are searched",
+    "distractors": ["Only MFD is searched", "Only UFD is searched", "The file is accessed directly"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "In UNIX, what is a link?",
+    "answer": "A pointer to another file or subdirectory",
+    "distractors": ["A copy of the file", "A shortcut to a directory", "A file system partition"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "Management of metadata information is done by:",
+    "answer": "Logical file system layer",
+    "distractors": ["Physical file system layer", "I/O control layer", "Application layer"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "When a process closes the file:",
+    "answer": "System wide entry's open count is decremented",
+    "distractors": ["The file is deleted", "The file is locked", "The process terminates"]
+  },
+  {
+    "chapter": "CH5",
+    "question": "What is true about Directories?",
+    "answer": "They are files contain list of file names and other information related to these files",
+    "distractors": ["They are not files", "They only contain file names", "They are stored in the cache memory"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "Full virtualization:",
+    "answer": "Simulates hardware within software",
+    "distractors": ["Simulates software within hardware", "Does not simulate hardware", "Uses a hypervisor type 2"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "In _____ VMs do not simulate the underlying hardware:",
+    "answer": "Para virtualization",
+    "distractors": ["Full virtualization", "Hardware virtualization", "OS-level virtualization"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "An operating system running on a type ____ VM is full virtualization:",
+    "answer": "1",
+    "distractors": ["2", "3", "4"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "The solution to implement full virtualization is:",
+    "answer": "Hardware",
+    "distractors": ["Software", "Firmware", "Operating System"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "Bare metal Hypervisor sits on top of:",
+    "answer": "Physical hardware",
+    "distractors": ["Host Operating System", "Virtual Machine", "Application Layer"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "If virtualization occurs at application level, OS level and hardware level, then the service in cloud is:",
+    "answer": "SaaS",
+    "distractors": ["PaaS", "IaaS", "DaaS"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "VMM is:",
+    "answer": "A layer of software",
+    "distractors": ["A type of hardware", "An operating system", "A virtual machine"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "VMM facilitates sharing of:",
+    "answer": "CPU, memory & I/O",
+    "distractors": ["Only CPU", "Only memory", "Only I/O"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "A Docker image is:",
+    "answer": "Read-only template",
+    "distractors": ["A running container", "A virtual machine", "A type of hypervisor"]
+  },
+  {
+    "chapter": "CH6",
+    "question": "Docker image is:",
+    "answer": "An open source containerization technology for building and containerizing applications",
+    "distractors": ["A full virtualization solution", "A type 1 hypervisor", "A proprietary operating system"]
+  }
+]
